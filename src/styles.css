@@ -35,12 +35,13 @@
 :root {
   --radius: 8px;
   --background: #000000;
-  --foreground: #e9e7e3;
-  --card: #191919;
-  --muted: #232323;
-  --muted-foreground: #a5a5a3;
-  --border: #2b2b2b;
-  --soft: #bdbdb8;
+  --heading: #f5f3ef;
+  --foreground: #e2dfd9;
+  --card: #111110;
+  --muted: #1b1a18;
+  --muted-foreground: #84817a;
+  --border: #201f1d;
+  --soft: #a8a59e;
   color-scheme: dark;
 }
 
@@ -130,6 +131,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-serif);
+  color: var(--heading);
 }
 h1 {
   margin: 0;
@@ -172,7 +174,7 @@ h1 {
 .prose a,
 .news-list a {
   text-decoration-line: underline;
-  text-decoration-color: #6a6a65;
+  text-decoration-color: #52504b;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
   transition:
@@ -240,7 +242,7 @@ h1 {
 .personal-note .prose {
   margin: 0.5rem 0 1rem;
   padding-left: 1.15rem;
-  border-left: 1px solid #555;
+  border-left: 1px solid #383632;
   color: var(--soft);
 }
 .personal-quote.prose {
@@ -339,7 +341,7 @@ h2 {
   text-decoration: none;
   font-family: var(--font-serif);
   font-size: 0.875rem;
-  border-bottom: 1px solid #555;
+  border-bottom: 1px solid #3e3c38;
   padding-block: 0.35rem;
   transition:
     color 160ms,
@@ -368,8 +370,8 @@ h2 {
   align-self: start;
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  background: #202020;
-  border: 1px solid #333;
+  background: var(--card);
+  border: 1px solid var(--border);
   border-radius: 5px;
 }
 .record-media img {
@@ -452,7 +454,7 @@ h3 a {
 }
 h3 a:hover {
   text-decoration: underline;
-  text-decoration-color: #777;
+  text-decoration-color: #5e5b55;
 }
 .record-meta,
 .record-date,
@@ -473,9 +475,9 @@ h3 a:hover {
 }
 .people strong {
   font-weight: 500;
-  color: #ddd;
+  color: var(--foreground);
   text-decoration: underline;
-  text-decoration-color: #666;
+  text-decoration-color: #52504b;
   text-underline-offset: 3px;
 }
 .people a {
@@ -489,7 +491,7 @@ h3 a:hover {
   font-family: var(--font-serif);
   font-size: 0.85rem;
   line-height: 1.7;
-  color: #c1c1b9;
+  color: #b8b4ac;
 }
 .record-description,
 .bullet-list,
@@ -516,9 +518,9 @@ h3 a:hover {
   min-height: 24px;
   font-family: var(--font-serif);
   font-size: 0.875rem;
-  color: #d9d9d3;
+  color: #d4d0c8;
   text-decoration: underline;
-  text-decoration-color: #555;
+  text-decoration-color: #4a4843;
   text-underline-offset: 4px;
   transition:
     color 160ms,
@@ -560,6 +562,7 @@ h3 a:hover {
 .experience-group-title {
   font-family: var(--font-serif);
   font-size: 1.05rem;
+  color: var(--heading);
 }
 .experience-group-description {
   font-size: 0.8125rem;
@@ -666,7 +669,7 @@ h3 a:hover {
   margin-top: 0.15rem;
 }
 .bullet-list li::marker {
-  color: #72726e;
+  color: #5c5954;
   font-size: 0.65em;
 }
 .skills-list {
@@ -682,6 +685,7 @@ h3 a:hover {
 .skills-list dt {
   font-weight: 500;
   font-size: 0.9375rem;
+  color: var(--heading);
 }
 .skills-list dd {
   margin: 0;
@@ -731,7 +735,7 @@ h3 a:hover {
 }
 .record-description a {
   text-decoration: underline;
-  text-decoration-color: #666;
+  text-decoration-color: #52504b;
   text-underline-offset: 3px;
 }
 .outreach-photos {
@@ -1188,6 +1192,7 @@ h3 a:hover {
 @media print {
   :root {
     --background: #fff;
+    --heading: #000;
     --foreground: #111;
     --muted-foreground: #555;
     --soft: #333;
