@@ -148,7 +148,7 @@ export const experience: TimelineItem[] = [
     role: "Platform & AI Engineer (Graduate Trainee)",
     org: "Quidax Technologies",
     location: "Lagos, Nigeria · Remote",
-    period: "Jan 2026 - Present",
+    period: "Jan 2026 - Nov 2026",
     bullets: [
       "Optimized AWS EKS autoscaling with Karpenter, increasing CPU utilization from 20% to 50% and memory utilization from 30% to 70%, reducing infrastructure costs by 8% while maintaining reliability.",
       "Modernized legacy manual Kargo deployment workflows by migrating Node, Python, Go, and Java services to reusable GitHub Actions and Argo CD pipelines, helping achieve 98% automated deployment/failover coverage across 1,099 jobs.",
