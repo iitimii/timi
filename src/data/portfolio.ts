@@ -699,6 +699,18 @@ export const writings: Writing[] = [
 
 export const news: NewsItem[] = [
   {
+    date: "Dec 2026",
+    academic: true,
+    content: [
+      "I gave the talk ",
+      {
+        label: "SmolWAM: Making World-Action Models Fast Enough for Real-Time Control",
+        href: "https://docs.google.com/presentation/d/1I4jxBVgeT726-y67OGHU0SUh3bxmXZwSpCRrwak4ido/edit?usp=sharing",
+      },
+      " at the ML Lagos Technical Session.",
+    ],
+  },
+  {
     date: "Nov 2026",
     academic: true,
     content: [
@@ -851,6 +863,12 @@ export const education: TimelineItem[] = [
 ];
 
 export const talks = [
+  {
+    title: "SmolWAM: Making World-Action Models Fast Enough for Real-Time Control",
+    organization: "ML Lagos Technical Session",
+    date: "Dec 2026",
+    href: "https://docs.google.com/presentation/d/1I4jxBVgeT726-y67OGHU0SUh3bxmXZwSpCRrwak4ido/edit?usp=sharing",
+  },
   {
     title: "SmolWAM: A Latent World-Action Model for Robotic Manipulation on Edge Devices",
     organization: "The Action Gap Workshop, CoRL",
