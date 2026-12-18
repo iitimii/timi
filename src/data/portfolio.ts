@@ -479,6 +479,7 @@ export const publications: Publication[] = [
       { label: "Model", href: "https://huggingface.co/timiiowolabi/SmolWAM" },
       { label: "Website", href: "https://smolwam.vercel.app/" },
       { label: "Talk", href: "https://youtu.be/2TUbTEJ1drY" },
+      { label: "Poster", href: "/talks/smolwam-action-gap-poster.pdf" },
     ],
     image: "/research/thumbnails/smolwam-panda-mujoco.webp",
     imageAlt:
