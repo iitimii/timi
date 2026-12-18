@@ -457,6 +457,7 @@ export function Talks() {
                 )}
               </h3>
               <p>{talk.organization}</p>
+              {talk.links ? <ResourceLinks links={talk.links} /> : null}
             </div>
           </li>
         ))}

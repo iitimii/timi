@@ -478,6 +478,7 @@ export const publications: Publication[] = [
       { label: "Code", href: "https://github.com/iitimii/SmolWAM" },
       { label: "Model", href: "https://huggingface.co/timiiowolabi/SmolWAM" },
       { label: "Website", href: "https://smolwam.vercel.app/" },
+      { label: "Talk", href: "https://youtu.be/2TUbTEJ1drY" },
     ],
     image: "/research/thumbnails/smolwam-panda-mujoco.webp",
     imageAlt:
@@ -868,6 +869,13 @@ export const talks = [
     organization: "ML Lagos Technical Session",
     date: "Dec 2026",
     href: "https://docs.google.com/presentation/d/1I4jxBVgeT726-y67OGHU0SUh3bxmXZwSpCRrwak4ido/edit?usp=sharing",
+    links: [
+      { label: "Video", href: "https://youtu.be/2TUbTEJ1drY" },
+      {
+        label: "Slides",
+        href: "https://docs.google.com/presentation/d/1I4jxBVgeT726-y67OGHU0SUh3bxmXZwSpCRrwak4ido/edit?usp=sharing",
+      },
+    ],
   },
   {
     title: "SmolWAM: A Latent World-Action Model for Robotic Manipulation on Edge Devices",
