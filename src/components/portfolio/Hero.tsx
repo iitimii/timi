@@ -27,6 +27,13 @@ export function Hero() {
           className="portrait"
         />
         <p>
+          I'm a Grad student at the{" "}
+          <a href="https://uwaterloo.ca/" target="_blank" rel="noopener noreferrer">
+            University of Waterloo
+          </a>
+          .
+        </p>
+        <p>
           I lead the Embodied AI Research Group at{" "}
           <a href="https://mlcollective.org/" target="_blank" rel="noopener noreferrer">
             ML Collective

@@ -6,6 +6,7 @@ Organization marks used beside experience and education entries. Assets are stor
 - ML Collective: https://mlcollective.org/static/favicon.ico
 - WaySense: https://www.facebook.com/WaySenseApp/ (profile photo, photo ID 122205305954936389, resized to WebP)
 - Oxford Robotics Institute: https://ori.ox.ac.uk/media/ljund3ju/ori-favicon-2018-final.png
+- University of Waterloo: https://www.google.com/s2/favicons?domain=uwaterloo.ca&sz=128 (official site favicon)
 - Covenant University: https://www.google.com/s2/favicons?domain=covenantuniversity.edu.ng&sz=128 (official site favicon)
 - Schneider Electric: https://www.google.com/s2/favicons?domain=se.com&sz=128 (official site favicon)
 - APWEN: https://www.apwen.org.ng/media/APWEN/website/WhatsApp_Image_2022-07-29_at_10.11.22_PM.jpeg (official homepage logo, resized to WebP)

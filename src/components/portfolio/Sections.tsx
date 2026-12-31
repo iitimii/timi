@@ -155,6 +155,7 @@ const organizationLogos: Record<string, { src: string; name: string }[]> = {
   "Scrella Technologies": [{ src: "scrella.ico", name: "Scrella" }],
   "ML Collective": [{ src: "ml-collective.ico", name: "ML Collective" }],
   WaySense: [{ src: "waysense.webp", name: "WaySense" }],
+  "University of Waterloo": [{ src: "uwaterloo.png", name: "University of Waterloo" }],
   "Covenant University": [{ src: "covenant.png", name: "Covenant University" }],
   "Schneider Electric": [{ src: "schneider.png", name: "Schneider Electric" }],
 };
@@ -390,7 +391,7 @@ export function Experience() {
         <ExperienceGroup title="Research Experience" summary="ML Collective · WaySense">
           <Timeline items={researchExperience} />
         </ExperienceGroup>
-        <ExperienceGroup title="Education" summary="Covenant University · Electrical Engineering">
+        <ExperienceGroup title="Education" summary="University of Waterloo · Covenant University">
           <Timeline items={education} />
         </ExperienceGroup>
         <ExperienceGroup

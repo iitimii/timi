@@ -76,7 +76,7 @@ export const profile = {
   name: "Timi Owolabi",
   shortName: "Timi Owolabi",
   role: "ML Systems Engineer",
-  location: "Lagos, Nigeria",
+  location: "Waterloo, Canada",
   email: "timiiowolabi@gmail.com",
   github: "https://github.com/iitimii",
   linkedin: "https://www.linkedin.com/in/timi-owolabi/",
@@ -852,6 +852,12 @@ export const navItems = [
 ] as const;
 
 export const education: TimelineItem[] = [
+  {
+    role: "MEng in Electrical and Computer Engineering (Co-op)",
+    org: "University of Waterloo",
+    location: "Waterloo, Canada",
+    period: "Jan 2027 - Present",
+  },
   {
     role: "B.Eng. Electrical Engineering",
     org: "Covenant University",
