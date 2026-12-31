@@ -76,8 +76,8 @@ export const profile = {
   name: "Timi Owolabi",
   shortName: "Timi Owolabi",
   role: "ML Systems Engineer",
-  location: "Waterloo, Canada",
-  email: "timiiowolabi@gmail.com",
+  location: "Waterloo, ON, Canada",
+  email: "timi.owolabi@uwaterloo.ca",
   github: "https://github.com/iitimii",
   linkedin: "https://www.linkedin.com/in/timi-owolabi/",
   x: "https://x.com/iitiimii",
@@ -145,14 +145,14 @@ export const skillGroups = [
 
 export const experience: TimelineItem[] = [
   {
-    role: "Platform & AI Engineer (Graduate Trainee)",
+    role: "Platform Engineer (Graduate Trainee)",
     org: "Quidax Technologies",
-    location: "Lagos, Nigeria · Remote",
+    location: "Lagos, Nigeria",
     period: "Jan 2026 - Nov 2026",
     bullets: [
       "Optimized AWS EKS autoscaling with Karpenter, increasing CPU utilization from 20% to 50% and memory utilization from 30% to 70%, reducing infrastructure costs by 8% while maintaining reliability.",
       "Modernized legacy manual Kargo deployment workflows by migrating Node, Python, Go, and Java services to reusable GitHub Actions and Argo CD pipelines, helping achieve 98% automated deployment/failover coverage across 1,099 jobs.",
-      "Instrumented the merchant platform with distributed tracing and logging using OpenTelemetry, enabling engineers to root-cause production incidents independently and reducing cross-team escalations.",
+      "Led the engineering track of QuidaxOS, an AI agent that supports Engineering, Product, and Design teams from product discovery to deployment, reducing handoff friction and aligning execution with company objectives.",
     ],
   },
   {
@@ -161,9 +161,8 @@ export const experience: TimelineItem[] = [
     location: "San Francisco, California · Remote",
     period: "Jan 2026 - Feb 2026",
     bullets: [
-      "Served as founding engineer and ML team lead, building the company's AI infrastructure on Google Cloud Vertex AI.",
-      "Shipped a production multi-agent defense system for phishing, deepfake audio, and synthetic video detection.",
-      "Built a self-improving threat detection system using LangSmith-hosted agents and anomaly detection networks on Google Cloud Run, reducing verification time from about one hour to under 20 seconds.",
+      "Founding engineer and ML team lead on a short-term contract, building the company's AI infrastructure on Google Cloud Vertex AI and shipping a production multi-agent defense system for phishing, deepfake audio, and synthetic video detection.",
+      "Developed a self-improving AI threat detection system using LangSmith-hosted agents and anomaly detection neural networks on Google Cloud Run, reducing malicious email and phone call verification time from about 1 hour to under 20 seconds while enabling continuous self-supervised model retraining from production signals.",
     ],
   },
   {
@@ -172,9 +171,8 @@ export const experience: TimelineItem[] = [
     location: "Lagos, Nigeria",
     period: "Jul 2024 - Dec 2024",
     bullets: [
-      "Led a three-person ML team and built the company's AI infrastructure on AWS SageMaker, covering the full MLOps lifecycle from data collection to production deployment.",
-      "Designed an AI-powered phone inspection pipeline using fine-tuned YOLOv11, CLAHE, spectral analysis, and Google PaliGemma.",
-      "Eliminated manual approval and reduced onboarding review time from five minutes to 18 seconds.",
+      "Led a three-person ML team and built the company's AI infrastructure on AWS SageMaker, architecting the full MLOps lifecycle from data collection through production deployment.",
+      "Designed and deployed an AI-powered phone inspection pipeline using fine-tuned YOLOv11, CLAHE, spectral analysis, and Google PaliGemma to detect device imperfections from user videos, eliminating manual approval and reducing onboarding review time from 5 minutes to 18 seconds.",
     ],
   },
   {
@@ -184,8 +182,8 @@ export const experience: TimelineItem[] = [
     period: "Aug 2023 - Oct 2023",
     organizationUrl: "https://www.se.com/",
     bullets: [
-      "Ran self-driving-car robotics workshops and partnered with NGOs to deliver STEM tutoring aligned with Schneider Electric's global youth-empowerment initiative.",
-      "Reviewed NGO support budgets exceeding $60,000 each, ensuring alignment with sustainability program objectives.",
+      "Conducted robotics workshops for young students on building a self-driving car.",
+      "Partnered with NGOs to deliver STEM tutoring aligned with Schneider Electric's global initiative to empower 1 million youths.",
     ],
   },
 ];
@@ -217,6 +215,19 @@ export const projects: PortfolioProject[] = [
     imageAlt: "Arena memory allocation and reset in the C++ inference engine",
     collaborators: [{ name: "Timi Owolabi", self: true }],
     links: [{ label: "Code", href: "https://github.com/iitimii/llm-engine" }],
+  },
+  {
+    name: "Muta",
+    titleLink: "https://muta-iq.vercel.app/",
+    kind: "Offline AI tutor",
+    period: "2026",
+    description:
+      "Built an offline, personalized AI tutor for CPU-only laptops, optimizing local LLM inference through quantization-aware training and pruning. Used by 200 students and won 3rd place ($5,000) in the 2026 Africa Deep Tech Challenge.",
+    tags: ["Python", "C++", "Hugging Face", "llama.cpp"],
+    image: "/projects/muta.svg",
+    imageAlt: "Muta wordmark",
+    collaborators: [{ name: "Timi Owolabi", self: true }],
+    links: [{ label: "Website", href: "https://muta-iq.vercel.app/" }],
   },
   {
     name: "Coordinated Control of Multi-Quadrotor Swarms",
@@ -433,12 +444,13 @@ export const researchExperience: TimelineItem[] = [
     location: "Global · Remote",
     period: "Jun 2026 - Present",
     bullets: [
-      "Optimize large world-action models for efficient inference on resource-constrained edge devices.",
-      "Implemented layer skipping on NVIDIA's Cosmos3-Edge-DROID model to develop the compact SmolWAM world-action model.",
+      "Led a four-author research collaboration, formulating hypotheses, designing experiments, and investigating which components of pretrained video world models are necessary for robot control.",
+      "Developed SmolWAM, a 0.88B-parameter world-action model distilled from NVIDIA's Cosmos Policy, using single-frame visual latents, cached language features, 12 of 28 transformer blocks, and one-step action and future-latent prediction.",
+      "Achieved 95.5% success across 400 LIBERO episodes after 3.6 GPU-hours of training, with 11× faster inference (624 to 57 ms), 18.5× fewer FLOPs, and 3.2× lower peak GPU memory.",
     ],
   },
   {
-    role: "Undergraduate Research Assistant",
+    role: "Research Assistant",
     org: "WaySense",
     location: "Oxford, United Kingdom · Remote",
     period: "Mar 2024 - Sep 2024",
@@ -449,8 +461,8 @@ export const researchExperience: TimelineItem[] = [
       affiliationHref: "https://ori.ox.ac.uk/",
     },
     bullets: [
-      "Analyzed the Lyft Level 5 dataset for multi-agent vehicle state estimation, lane-change detection, and explainable autonomous driving.",
-      "Adapted the fast subset-scan algorithm to graph neural networks for statistically significant traffic anomaly detection.",
+      "Pioneered the adaptation of the Fast Generalized Subset Scan algorithm to Graph Neural Networks and graph-convolutions, deriving empirical p-values and tail tests to detect anomalous vehicle groups and interpret autonomous-driving decisions.",
+      "Modeled autonomous-driving scenes from the Lyft Level 5 dataset as vehicle-interaction graphs, analyzing agent positions, velocities, and lane-change behaviors to improve decision explainability.",
     ],
   },
 ];
@@ -459,8 +471,8 @@ export const publications: Publication[] = [
   {
     title: "SmolWAM: A Latent World-Action Model for Robotic Manipulation on Edge Devices",
     titleLink: "https://smolwam.vercel.app/",
-    venuePrefix: "NeurIPS Workshop on",
-    venue: "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+    venue:
+      "NeurIPS 2026 Workshop on Robot Learning with World Models: Capabilities, Frontiers, and Challenges; CoRL 2026 Workshop on The Action Gap: Large Generative Models Learn Rich Knowledge; and CoRL 2026 Workshop on Do Robots Need World Models?",
     year: "2026",
     description:
       "SmolWAM is a compact latent world-action model for robotic manipulation, achieving 95.5% success on LIBERO while running 11× faster and using 3.2× less GPU memory than its Cosmos Policy teacher, while retaining future-scene prediction.",
@@ -486,39 +498,6 @@ export const publications: Publication[] = [
       "A locally rendered MuJoCo scene with a Franka Panda arm reaching toward a red cube in a tabletop tray.",
     video: "/videos/smolwam-vs-cosmos.mp4",
     videoLabel: "SmolWAM and Cosmos Policy side-by-side comparison across four LIBERO tasks",
-  },
-  {
-    title: "Fuzzy-PID Controller for Liquid Level Control of Tank Systems",
-    titleLink:
-      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mJOLhAcAAAAJ&authuser=1&citation_for_view=mJOLhAcAAAAJ:2osOgNQ5qMEC",
-    venue: "NIPES-Journal of Science and Technology",
-    year: "2025",
-    description:
-      "A Fuzzy-PID controller for single- and double-tank systems that improves handling of nonlinearity, uncertainty, and multivariable disturbances over conventional PID control.",
-    authors: [
-      {
-        name: "Ayokunle Awelewa",
-        href: "https://scholar.google.com/citations?user=gU5hEtMAAAAJ&hl=en",
-      },
-      {
-        name: "Kayode Ojo",
-        href: "https://scholar.google.com/citations?user=2EfkhzQAAAAJ&hl=en",
-      },
-      {
-        name: "Toluwa Abimbola-Oladejo",
-        href: "https://www.linkedin.com/in/toluwa-abimbola-oladejo-9b350b162/",
-      },
-      { name: "Timilehin Owolabi", self: true },
-    ],
-    links: [
-      {
-        label: "Paper",
-        href: "https://journals.nipes.org/index.php/jstrissue/article/download/2506/1612",
-      },
-    ],
-    image: "/research/thumbnails/fuzzy-pid.webp",
-    imageAlt:
-      "Two coupled turquoise water tanks with fuzzy membership curves and a damped control response.",
   },
   {
     title:
@@ -552,6 +531,39 @@ export const publications: Publication[] = [
     image: "/research/thumbnails/nn-optimization.webp",
     imageAlt:
       "Copper sampling pins and a sparse white descent path across a sculpted optimization landscape.",
+  },
+  {
+    title: "Fuzzy-PID Controller for Liquid Level Control of Tank Systems",
+    titleLink:
+      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=mJOLhAcAAAAJ&authuser=1&citation_for_view=mJOLhAcAAAAJ:2osOgNQ5qMEC",
+    venue: "NIPES-Journal of Science and Technology",
+    year: "2025",
+    description:
+      "A Fuzzy-PID controller for single- and double-tank systems that improves handling of nonlinearity, uncertainty, and multivariable disturbances over conventional PID control.",
+    authors: [
+      {
+        name: "Ayokunle Awelewa",
+        href: "https://scholar.google.com/citations?user=gU5hEtMAAAAJ&hl=en",
+      },
+      {
+        name: "Kayode Ojo",
+        href: "https://scholar.google.com/citations?user=2EfkhzQAAAAJ&hl=en",
+      },
+      {
+        name: "Toluwa Abimbola-Oladejo",
+        href: "https://www.linkedin.com/in/toluwa-abimbola-oladejo-9b350b162/",
+      },
+      { name: "Timilehin Owolabi", self: true },
+    ],
+    links: [
+      {
+        label: "Paper",
+        href: "https://journals.nipes.org/index.php/jstrissue/article/download/2506/1612",
+      },
+    ],
+    image: "/research/thumbnails/fuzzy-pid.webp",
+    imageAlt:
+      "Two coupled turquoise water tanks with fuzzy membership curves and a damped control response.",
   },
   {
     title:
@@ -602,13 +614,13 @@ export const publications: Publication[] = [
         name: "Tobiloba Somefun",
         href: "https://scholar.google.com/citations?user=O3zFs20AAAAJ&hl=en",
       },
+      { name: "Nelson Elijah", href: "https://www.nelsonelijah.com/" },
       { name: "Adrian Egbewe Igho-Orere", href: "https://ng.linkedin.com/in/adrian-igho-orere" },
+      { name: "Timilehin Owolabi", self: true },
       {
         name: "Comfort Somefun",
         href: "https://ace.covenantuniversity.edu.ng/ra-student.php?user=42",
       },
-      { name: "Nelson Elijah", href: "https://www.nelsonelijah.com/" },
-      { name: "Timilehin Owolabi", self: true },
       {
         name: "Samson Ongbali",
         href: "https://scholar.google.com/citations?user=lDAAR6wAAAAJ&hl=en",
@@ -628,10 +640,19 @@ export const publications: Publication[] = [
 
 export const impact: TimelineItem[] = [
   {
+    org: "CoRL 2026 Workshops",
+    role: "Reviewer",
+    location: "Global · Remote",
+    period: "2026",
+    description:
+      "Served as a peer reviewer for the CoRL 2026 workshops “Pretrain to Adapt” and “Do Robots Need World Models?”",
+    monogram: "CR",
+  },
+  {
     org: "The Classroom Project",
     role: "Founder",
     location: "Lagos and Abuja, Nigeria",
-    period: "Dec 2024 - Present",
+    period: "2026 - Present",
     description:
       "Provide mentorship, learning resources, and hands-on STEM support to underserved secondary schools in Lagos and children at the Durumi IDP camp in Abuja.",
     photos: [
@@ -653,6 +674,16 @@ export const impact: TimelineItem[] = [
     image: "/organizations/classroom-project.webp",
     imageAlt: "The Classroom Project logo",
     organizationUrl: "https://www.linkedin.com/company/113221087",
+  },
+  {
+    org: "Robotics Research Team, Google Developer Groups on Campus",
+    role: "Founder & Lead",
+    location: "Ogun, Nigeria",
+    period: "2024 - 2025",
+    description:
+      "Founded and led the campus robotics research team, working on reinforcement learning, vision-language-action models, and low-cost robotic systems.",
+    image: "/organizations/covenant.png",
+    imageAlt: "Covenant University logo",
   },
   {
     org: "Association of Electrical and Information Engineering Students",
@@ -700,6 +731,15 @@ export const writings: Writing[] = [
 ];
 
 export const news: NewsItem[] = [
+  {
+    date: "Jan 2027",
+    academic: true,
+    content: [
+      "Started my Master of Engineering in Electrical and Computer Engineering at the ",
+      { label: "University of Waterloo", href: "https://uwaterloo.ca/" },
+      ".",
+    ],
+  },
   {
     date: "Dec 2026",
     academic: true,
@@ -853,19 +893,19 @@ export const navItems = [
 
 export const education: TimelineItem[] = [
   {
-    role: "MEng in Electrical and Computer Engineering (Co-op)",
+    role: "Master of Engineering, Electrical and Computer Engineering",
     org: "University of Waterloo",
-    location: "Waterloo, Canada",
+    location: "Waterloo, ON, Canada",
     period: "Jan 2027 - Present",
   },
   {
-    role: "B.Eng. Electrical Engineering",
+    role: "Bachelor of Engineering, Electrical and Electronics Engineering",
     org: "Covenant University",
-    location: "Ota, Nigeria",
-    period: "Class of 2025",
+    location: "Ogun, Nigeria",
+    period: "Sep 2020 - Aug 2025",
     bullets: [
-      "First Class Honours · GPA: 4.85/5.0 · Top 2% of my department.",
-      "Led the Robotics Research Team, working on reinforcement learning, vision-language-action models, and low-cost robotic systems.",
+      "First Class Honours · GPA: 4.85/5.0 · Top 2% in Department.",
+      "Thesis: Coordinated Control of Quadrotor Swarms: Classical, Adaptive, and Learning-Based Methods.",
     ],
   },
 ];
